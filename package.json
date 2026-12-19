@@ -1,0 +1,52 @@
+{
+  "name": "eboekhouden-mcp",
+  "version": "0.1.0",
+  "description": "Unofficial MCP server for the e-Boekhouden.nl REST API: connect Claude, Copilot or another AI assistant to your bookkeeping",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "e-boekhouden",
+    "boekhouding",
+    "accounting",
+    "claude",
+    "copilot"
+  ],
+  "author": "JD Training & Advies",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jdtraining/eboekhouden-mcp.git"
+  },
+  "homepage": "https://github.com/jdtraining/eboekhouden-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/jdtraining/eboekhouden-mcp/issues"
+  },
+  "type": "module",
+  "bin": {
+    "eboekhouden-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "README.nl.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
