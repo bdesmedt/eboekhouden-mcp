@@ -196,7 +196,7 @@ Tekstfilters ondersteunen de jokertekens `%` (willekeurige tekens) en `?` (één
 |---|---|---|
 | `EBOEKHOUDEN_API_TOKEN` | (verplicht) | Je e-Boekhouden API-token |
 | `EBOEKHOUDEN_ALLOW_WRITE` | `false` | `true` voegt de tools toe die gegevens aanmaken en wijzigen |
-| `EBOEKHOUDEN_SOURCE` | `eboekhouden-mcp` | Naam waarmee deze koppeling zich bij e-Boekhouden meldt; helpt hun support de koppeling te herkennen |
+| `EBOEKHOUDEN_SOURCE` | `eboekh_mcp` | Naam waarmee deze koppeling zich bij e-Boekhouden meldt; helpt hun support de koppeling te herkennen. Maximaal 10 tekens: letters, cijfers, underscores en spaties |
 
 ## Privacy en beveiliging
 

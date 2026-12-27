@@ -196,7 +196,7 @@ Text filters accept the wildcards `%` (any characters) and `?` (one character), 
 |---|---|---|
 | `EBOEKHOUDEN_API_TOKEN` | (required) | Your e-Boekhouden API token |
 | `EBOEKHOUDEN_ALLOW_WRITE` | `false` | `true` adds the tools that create and change data |
-| `EBOEKHOUDEN_SOURCE` | `eboekhouden-mcp` | Name this integration reports to e-Boekhouden; helps their support recognise it |
+| `EBOEKHOUDEN_SOURCE` | `eboekh_mcp` | Name this integration reports to e-Boekhouden; helps their support recognise it. At most 10 characters: letters, digits, underscores and spaces |
 
 ## Privacy and security
 

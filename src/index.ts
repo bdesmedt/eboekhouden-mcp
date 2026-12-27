@@ -12,7 +12,7 @@ if (!apiToken) {
   process.exit(1);
 }
 const allowWrite = /^(1|true|yes)$/i.test(process.env.EBOEKHOUDEN_ALLOW_WRITE ?? "");
-const client = new EBoekhoudenClient(apiToken, process.env.EBOEKHOUDEN_SOURCE ?? "eboekhouden-mcp");
+const client = new EBoekhoudenClient(apiToken, process.env.EBOEKHOUDEN_SOURCE ?? "eboekh_mcp");
 
 const server = new McpServer({ name: "eboekhouden", version: "0.1.0" });
 
